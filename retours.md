@@ -23,6 +23,9 @@
 - 2026-11-29 · Responsable Affiliation Display - Social Ads & Influence · Fnac Darty · postulé (HelloWork)
 - 2026-11-29 · Chef Projet CRM et Data Marketing Automation · Mitsubishi Electric France · postulé (HelloWork)
 - 2026-11-29 · Chef de Projet CRM - Compte Hyundai · INNOCEAN France · offre fermée (ne plus proposer)
+- 2026-11-29 · CRM & Marketing Automation Specialist · IONIS Education Group · postulé (HelloWork)
+- 2026-11-29 · Omnichannel CRM Activation Team Lead · Accor · postulé (SmartRecruiters)
+- 2026-11-29 · Marketing Operations Manager · Inqom · pas intéressé après lecture de l'offre (ne plus proposer)
 
 ## Types de postes hors cible / à remonter
 <!-- - ex. : « Consultant en cabinet : moins intéressé, baisser le score de 10 points » -->
