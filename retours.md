@@ -20,6 +20,9 @@
 - 2026-11-28 · CRM Marketing Specialist senior · BforBank · postulé (site carrière CA)
 - 2026-11-28 · Consultant Data CRM Senior Brevo · Elevate · offre fermée (ne plus proposer)
 - 2026-11-28 · CRM Manager · mym · offre fermée (ne plus proposer)
+- 2026-11-29 · Responsable Affiliation Display - Social Ads & Influence · Fnac Darty · postulé (HelloWork)
+- 2026-11-29 · Chef Projet CRM et Data Marketing Automation · Mitsubishi Electric France · postulé (HelloWork)
+- 2026-11-29 · Chef de Projet CRM - Compte Hyundai · INNOCEAN France · offre fermée (ne plus proposer)
 
 ## Types de postes hors cible / à remonter
 <!-- - ex. : « Consultant en cabinet : moins intéressé, baisser le score de 10 points » -->
