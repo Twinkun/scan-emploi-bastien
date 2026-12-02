@@ -12,7 +12,7 @@
 - 2026-11-28 · Responsable CRM Cycle de vie HM · Carrefour (Massy) · postulé (site carrière Carrefour)
 - 2026-11-28 · CRM Manager · LegalPlace · postulé (site carrière Teamtailor)
 - 2026-11-28 · Lifecycle Marketing Manager · Alma · postulé (Greenhouse)
-- 2026-11-28 · Senior CRM & Lifecycle Manager · Shadow · postulé (Welcome to the Jungle)
+- 2026-11-28 · Senior CRM & Lifecycle Manager · Shadow · entretien (premier échange téléphonique proposé le 2026-12-01)
 - 2026-11-28 · CRM & Marketing Automation Manager - Salesforce · Culligan · postulé (HelloWork)
 - 2026-11-28 · Head of CRM & Retention · Cabaia · postulé (HelloWork)
 - 2026-11-28 · CRM Lifecycle Manager · Cafeyn · postulé (site carrière)
