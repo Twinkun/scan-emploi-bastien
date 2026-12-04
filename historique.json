@@ -382,5 +382,37 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/86044175.html",
     "match": 72,
     "note": 16
+  },
+  {
+    "date_envoi": "2026-12-04",
+    "titre": "Agentic CRM Specialist",
+    "entreprise": "LegalPlace",
+    "url": "https://www.welcometothejungle.com/fr/companies/legalplace/jobs/agentic-crm-specialist_paris_zjoyxfdq",
+    "match": 84,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-04",
+    "titre": "Chef de projet CRM",
+    "entreprise": "NEXTON",
+    "url": "https://www.welcometothejungle.com/fr/companies/nexton-consulting/jobs/chef-de-projet-crm-h-f_paris_NEXTO_P0LeDl7",
+    "match": 82,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-04",
+    "titre": "Spécialiste Marketing Marché Kadéos",
+    "entreprise": "Edenred",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86040229.html",
+    "match": 68,
+    "note": 14
+  },
+  {
+    "date_envoi": "2026-12-04",
+    "titre": "Responsable Marketing Client",
+    "entreprise": "Biogaran",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86202727.html",
+    "match": 66,
+    "note": 14
   }
 ]
