@@ -430,5 +430,29 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/85090541.html",
     "match": 68,
     "note": 14
+  },
+  {
+    "date_envoi": "2026-12-07",
+    "titre": "Responsable Marketing CRM Automation",
+    "entreprise": "Bayard",
+    "url": "https://fr.linkedin.com/jobs/view/responsable-marketing-crm-automation-h-f-at-bayard-4492695215",
+    "match": 92,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-07",
+    "titre": "Consultant CRM & Marketing Confirmé - Uptoo Digital",
+    "entreprise": "Uptoo Digital",
+    "url": "https://uptoo.fr/emploi/offre/50761/consultant-crm-marketing-confirme-uptoo-digital",
+    "match": 78,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-07",
+    "titre": "Senior CRM Project Manager - Personalized Promotions & Wallet",
+    "entreprise": "Veepee",
+    "url": "https://www.hellowork.com/fr-fr/emplois/79807727.html",
+    "match": 72,
+    "note": 15
   }
 ]
