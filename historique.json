@@ -454,5 +454,37 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/79807727.html",
     "match": 72,
     "note": 15
+  },
+  {
+    "date_envoi": "2026-12-09",
+    "titre": "CRM Manager Senior (secteur automobile)",
+    "entreprise": "Altaïde (client distributeur auto)",
+    "url": "https://www.jobijoba.com/fr/annonce/54/0ad420af62479a32fbebb867f151168e",
+    "match": 88,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-09",
+    "titre": "Chef de Projet CRM Confirmé",
+    "entreprise": "TEAM INSIDE",
+    "url": "https://fr.linkedin.com/jobs/view/4481794203",
+    "match": 84,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-09",
+    "titre": "CRM Manager France (secteur Food)",
+    "entreprise": "Altaïde (client groupe alimentaire)",
+    "url": "https://www.jobijoba.com/fr/annonce/54/60bb3595d4c5e671f115e304095d9a6d",
+    "match": 82,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-09",
+    "titre": "CRM Lifecycle Marketing Specialist",
+    "entreprise": "Spiko",
+    "url": "https://fr.linkedin.com/jobs/view/4498130739",
+    "match": 78,
+    "note": 15
   }
 ]
