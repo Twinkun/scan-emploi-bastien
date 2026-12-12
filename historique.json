@@ -510,5 +510,21 @@
     "url": "https://fr.linkedin.com/jobs/view/4498765172",
     "match": 80,
     "note": 16
+  },
+  {
+    "date_envoi": "2026-12-12",
+    "titre": "CRM & Lifecycle Manager",
+    "entreprise": "Morning",
+    "url": "https://fr.linkedin.com/jobs/view/crm-lifecycle-manager-cdi-at-morning-4499709455",
+    "match": 86,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-12",
+    "titre": "Responsable Expérience Client",
+    "entreprise": "Prévoir",
+    "url": "https://www.hellowork.com/fr-fr/emplois/84342696.html",
+    "match": 70,
+    "note": 14
   }
 ]
