@@ -26,6 +26,8 @@
 - 2026-11-29 · CRM & Marketing Automation Specialist · IONIS Education Group · postulé (HelloWork)
 - 2026-11-29 · Omnichannel CRM Activation Team Lead · Accor · postulé (SmartRecruiters)
 - 2026-11-29 · Marketing Operations Manager · Inqom · pas intéressé après lecture de l'offre (ne plus proposer)
+- 2026-12-12 · CRM Efficiency Senior Manager · Accor · postulé (SmartRecruiters)
+- 2026-12-12 · CRM & Lifecycle Manager · Morning · postulé (Welcome to the Jungle)
 - 2026-12-12 · Responsable Marketing CRM Automation · Bayard · offre fermée (ne plus proposer)
 - 2026-12-12 · CRM Manager Senior (secteur automobile) · Altaïde · poste pourvu (ne plus proposer)
 - 2026-12-12 · Chef de Projet CRM Confirmé · TEAM INSIDE · écartée : régie chez client, rémunération sous la cible (ne plus proposer)
