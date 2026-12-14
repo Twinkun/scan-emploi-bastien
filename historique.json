@@ -526,5 +526,21 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/84342696.html",
     "match": 70,
     "note": 14
+  },
+  {
+    "date_envoi": "2026-12-14",
+    "titre": "CRM Campaign Manager",
+    "entreprise": "Ingeniance (client banque en ligne)",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86466382.html",
+    "match": 76,
+    "note": 13
+  },
+  {
+    "date_envoi": "2026-12-14",
+    "titre": "Chargé de projet CRM",
+    "entreprise": "Sisley Paris",
+    "url": "https://fr.linkedin.com/jobs/view/4499965216",
+    "match": 70,
+    "note": 13
   }
 ]
