@@ -542,5 +542,37 @@
     "url": "https://fr.linkedin.com/jobs/view/4499965216",
     "match": 70,
     "note": 13
+  },
+  {
+    "date_envoi": "2026-12-16",
+    "titre": "CRM Manager",
+    "entreprise": "Nooānce",
+    "url": "https://www.welcometothejungle.com/fr/companies/nooance/jobs/6e3e1c39-2a6b-410a-9ff7-37f0e7c0b71b",
+    "match": 88,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-16",
+    "titre": "Senior Lifecycle Marketing Manager",
+    "entreprise": "Lydia",
+    "url": "https://jobs.lydia-app.com/jobs/8867729-senior-lifecycle-marketing-manager-f-h",
+    "match": 85,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-16",
+    "titre": "Chef de Projet Marketing Client",
+    "entreprise": "Palais des Thés",
+    "url": "https://www.welcometothejungle.com/fr/companies/palais-des-thes/jobs/chef-de-projet-marketing-client-h-f_paris-75011_PDT_67DQLQ9",
+    "match": 78,
+    "note": 14
+  },
+  {
+    "date_envoi": "2026-12-16",
+    "titre": "Lead Martech",
+    "entreprise": "Converteo",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86536610.html",
+    "match": 72,
+    "note": 14
   }
 ]
