@@ -12,7 +12,7 @@
 - 2026-11-28 · Responsable CRM Cycle de vie HM · Carrefour (Massy) · postulé (site carrière Carrefour)
 - 2026-11-28 · CRM Manager · LegalPlace · postulé (site carrière Teamtailor)
 - 2026-11-28 · Lifecycle Marketing Manager · Alma · postulé (Greenhouse)
-- 2026-11-28 · Senior CRM & Lifecycle Manager · Shadow · entretien (appel RH passé le 2026-12-03 ; 2e entretien passé le 2026-12-10, bon ressenti, en attente de retour pour la suite)
+- 2026-11-28 · Senior CRM & Lifecycle Manager · Shadow · refus le 2026-12-17 après 2 entretiens (profil apprécié, mais ils veulent quelqu'un d'habitué au CRM produit / rétention / churn, pas à la génération de leads)
 - 2026-11-28 · CRM & Marketing Automation Manager - Salesforce · Culligan · postulé (HelloWork)
 - 2026-11-28 · Head of CRM & Retention · Cabaia · postulé (HelloWork)
 - 2026-11-28 · CRM Lifecycle Manager · Cafeyn · postulé (site carrière)
@@ -33,6 +33,7 @@
 - 2026-12-12 · Chef de Projet CRM Confirmé · TEAM INSIDE · écartée : régie chez client, rémunération sous la cible (ne plus proposer)
 
 ## Types de postes hors cible / à remonter
+- Retour Shadow (2026-12-17) : le profil de Bastien est lu comme « génération de leads / acquisition ». Sur les postes 100 % CRM produit, rétention ou churn (apps, abonnements), il risque de perdre face à des profils produit : signaler ce risque dans l'offre. Remonter les postes où l'acquisition par la base, la génération de leads, l'affiliation ou le CRM B2B est un atout.
 <!-- - ex. : « Consultant en cabinet : moins intéressé, baisser le score de 10 points » -->
 <!-- - ex. : « Postes SaaS B2B : très intéressé, remonter le score » -->
 
