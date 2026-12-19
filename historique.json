@@ -574,5 +574,21 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/86536610.html",
     "match": 72,
     "note": 14
+  },
+  {
+    "date_envoi": "2026-12-19",
+    "titre": "Growth Marketer (focus Build & CRM)",
+    "entreprise": "AssoConnect",
+    "url": "https://www.welcometothejungle.com/fr/companies/assoconnect/jobs/growth-marketer-focus-build-crm_paris",
+    "match": 78,
+    "note": 16
+  },
+  {
+    "date_envoi": "2026-12-19",
+    "titre": "Demand Gen Lead",
+    "entreprise": "Purchasely",
+    "url": "https://fr.linkedin.com/jobs/view/4504160405",
+    "match": 72,
+    "note": 14
   }
 ]
