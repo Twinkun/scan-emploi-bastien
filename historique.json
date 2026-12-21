@@ -590,5 +590,21 @@
     "url": "https://fr.linkedin.com/jobs/view/4504160405",
     "match": 72,
     "note": 14
+  },
+  {
+    "date_envoi": "2026-12-21",
+    "titre": "Chef de projet CRM",
+    "entreprise": "OMNES Education",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-crm-h-f-at-omnes-education-4503104452",
+    "match": 88,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-21",
+    "titre": "CRM Lead & Customer Growth",
+    "entreprise": "Tiime",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86701120.html",
+    "match": 80,
+    "note": 16
   }
 ]
