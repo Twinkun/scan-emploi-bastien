@@ -606,5 +606,21 @@
     "url": "https://www.hellowork.com/fr-fr/emplois/86701120.html",
     "match": 80,
     "note": 16
+  },
+  {
+    "date_envoi": "2026-12-23",
+    "titre": "Client Development Manager / Account Manager",
+    "entreprise": "CJ (Commission Junction)",
+    "url": "https://fr.linkedin.com/jobs/view/client-development-manager-account-manager-h-f-at-cj-4445158202",
+    "match": 84,
+    "note": 15
+  },
+  {
+    "date_envoi": "2026-12-23",
+    "titre": "Manager Conseil Data & CRM",
+    "entreprise": "Cartelis",
+    "url": "https://fr.linkedin.com/jobs/view/manager-conseil-data-crm-at-cartelis-4504086283",
+    "match": 78,
+    "note": 15
   }
 ]
