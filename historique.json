@@ -678,5 +678,29 @@
     "url": "https://fr.linkedin.com/jobs/view/consultant-senior-salesforce-marketing-cloud-f-h-at-kpmg-france-4502775803",
     "match": 74,
     "note": 14
+  },
+  {
+    "date_envoi": "2027-01-01",
+    "titre": "CRM Manager",
+    "entreprise": "Koala Interactive (Wyylde)",
+    "url": "https://fr.linkedin.com/jobs/view/crm-manager-h-f-at-koala-interactive-4505744665",
+    "match": 84,
+    "note": 16
+  },
+  {
+    "date_envoi": "2027-01-01",
+    "titre": "Responsable CRM et Data",
+    "entreprise": "Groupe média B2B européen (anonyme)",
+    "url": "https://www.jobijoba.com/fr/annonce/54/a1e07800ed20a0f60b726df320ebb335",
+    "match": 92,
+    "note": 15
+  },
+  {
+    "date_envoi": "2027-01-01",
+    "titre": "CRM & Customer Experience Manager",
+    "entreprise": "Enky",
+    "url": "https://fr.linkedin.com/jobs/view/crm-customer-experience-manager-at-enky-furniture-solutions-4506268230",
+    "match": 72,
+    "note": 13
   }
 ]
